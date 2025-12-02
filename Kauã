@@ -1,0 +1,10 @@
+echo "# Avalia-o-" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/kauasousa884kd-lang/Avalia-o-.git
+ git push -u origin main
+git remote add origin https://github.com/kauasousa884kd-lang/Avalia-o-.git
+ git branch -M main 
+git push -u origin main
